@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Order &amp; Receipt Exporter for Shopee</title>
+  <style>
+    :root {
+      --bg-page: #FFFFFF;
+      --bg-subtle: #F8F9FA;
+      --border: #E5E7EB;
+      --text-primary: #111827;
+      --text-secondary: #4B5563;
+      --text-muted: #6B7280;
+      --accent-focus: #2563EB;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .meta {
+      margin: 0 0 20px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .summary-box {
+      padding: 12px 16px;
+      margin-bottom: 24px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+
+    h2 {
+      margin: 24px 0 8px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      padding: 1px 4px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--accent-focus);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z" />
+        <path d="M8 7h8" />
+        <path d="M8 11h8" />
+        <path d="M8 15h5" />
+      </svg>
+      <h1>Privacy Policy — Order &amp; Receipt Exporter for Shopee</h1>
+    </header>
+
+    <p class="meta">Effective date: December 12, 2026</p>
+
+    <div class="summary-box">
+      All Shopee order data, CSV spreadsheets, and PDF receipts are processed 100% locally inside your Chrome browser. Your order history never leaves your device.
+    </div>
+
+    <h2>1. Order Data &amp; Local Processing</h2>
+    <p>
+      Order &amp; Receipt Exporter for Shopee passively reads Shopee order list API responses in your active browser tab while you browse your Shopee Purchases page.
+    </p>
+    <ul>
+      <li>Parsed order details are held temporarily in tab memory solely to generate your CSV and PDF receipt files locally.</li>
+      <li>No order details, item names, prices, shop names, or account identifiers are ever transmitted to any external server.</li>
+      <li>The extension includes zero analytics, zero telemetry, zero ads, and zero third-party tracking scripts.</li>
+    </ul>
+
+    <h2>2. Optional Pro License Verification</h2>
+    <p>
+      If you choose to unlock unlimited exports with a Pro license key, the extension sends only the license key you enter and the product identifier to Gumroad's license verification endpoint (<code>https://api.gumroad.com/v2/licenses/verify</code>) over HTTPS.
+    </p>
+    <p>
+      Once verified, only your unlock status and license key (<code>isPro</code>, <code>licenseKey</code>) are stored locally in Chrome via <code>chrome.storage.local</code>. You can clear this stored key at any time using the <strong>Remove key</strong> link in the extension footer.
+    </p>
+
+    <h2>3. Browser Permissions</h2>
+    <ul>
+      <li><code>activeTab</code>: Detects whether your active tab is a supported Shopee region and communicates with the page's order capture script when you open the popup.</li>
+      <li><code>downloads</code>: Saves the generated PDF receipts, CSV summary, or ZIP archive directly to your computer.</li>
+      <li><code>storage</code>: Saves your optional Pro license status locally in <code>chrome.storage.local</code>.</li>
+      <li>Host permissions for Shopee domains (<code>*.shopee.co.id</code>, <code>*.shopee.sg</code>, <code>*.shopee.com.my</code>, <code>*.shopee.ph</code>, <code>*.shopee.co.th</code>, <code>*.shopee.vn</code>, <code>*.shopee.com.br</code>, <code>*.shopee.tw</code>): Required to passively read order list responses on your Shopee Purchases page.</li>
+      <li>Host permission for <code>https://api.gumroad.com/*</code>: Used strictly when you click Activate to verify an optional Pro license key.</li>
+    </ul>
+
+    <h2>4. Contact</h2>
+    <p>
+      Questions about this privacy policy can be directed to the support contact listed on the Chrome Web Store or Gumroad product page.
+    </p>
+
+    <footer class="footer">
+      Order &amp; Receipt Exporter for Shopee — Local-first browser utility.
+    </footer>
+  </main>
+</body>
+</html>
